@@ -1,1 +1,1 @@
-- [GitHub Confluence](https://vchinnap.github.io/CloudOps-Confluence/)
+- [GitHub Confluence](https://vchinnap.github.io/CloudOps-Discussions/)
